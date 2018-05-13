@@ -1,4 +1,4 @@
-A NORI entity is an object from a NRI file. It is called an "ad" internally, which makes sense if you think about it (because they were likely originally used to show "advertisement" or promotional images on maps).
+A NORI entity is an object from an NRI file. It is called an "ad" internally, which makes sense if you think about it (because they were likely originally used to show "advertisement"/promotional images on maps).
 
 The object position is defined as a point object with an ID, X position, and Y position set.
 
